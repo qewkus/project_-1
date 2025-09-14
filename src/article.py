@@ -45,9 +45,9 @@ class Article:
         return cls.articles.get(article_id)
 
 
-if __name__ == "__main__":
-    new_article_1 = Article.insert("test1", "test1")
-    print(new_article_1.article_id)
-
-    new_article_2 = Article.insert("test2", "test2")
-    print(new_article_2.article_id)
+# if __name__ == "__main__":
+#     new_article_1 = Article.insert("test1", "test1")
+#     print(new_article_1.article_id)
+#
+#     new_article_2 = Article.insert("test2", "test2")
+#     print(new_article_2.article_id)
