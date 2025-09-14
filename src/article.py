@@ -35,6 +35,15 @@ class Article:
         return new_article
 
 
+    @classmethod
+    def search(cls, article_id):
+        """
+            Метод для поиска статьи по ID
+        """
+        # return cls('test3', 'test3 ')
+        return cls.articles[article_id]
+
+
 if __name__ == '__main__':
     new_article_1 = Article.insert('test1', 'test1')
     print(new_article_1.article_id)
