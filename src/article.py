@@ -51,4 +51,3 @@ class Article:
 #
 #     new_article_2 = Article.insert("test2", "test2")
 #     print(new_article_2.article_id)
-
